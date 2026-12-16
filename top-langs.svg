@@ -5,12 +5,12 @@
   <g transform="translate(0 62)">
     <clipPath id="barclip"><rect x="25" y="0" width="290" height="8" rx="4"/></clipPath>
     <g clip-path="url(#barclip)">
-    <rect x="25.00" y="0" width="143.95" height="8" fill="#4F5D95"/>
-    <rect x="168.95" y="0" width="51.70" height="8" fill="#f1e05a"/>
-    <rect x="220.65" y="0" width="25.36" height="8" fill="#00ADD8"/>
-    <rect x="246.01" y="0" width="24.91" height="8" fill="#3178c6"/>
-    <rect x="270.92" y="0" width="22.67" height="8" fill="#663399"/>
-    <rect x="293.59" y="0" width="21.41" height="8" fill="#ff5a03"/>
+    <rect x="25.00" y="0" width="143.86" height="8" fill="#4F5D95"/>
+    <rect x="168.86" y="0" width="51.67" height="8" fill="#f1e05a"/>
+    <rect x="220.53" y="0" width="25.53" height="8" fill="#00ADD8"/>
+    <rect x="246.06" y="0" width="24.89" height="8" fill="#3178c6"/>
+    <rect x="270.95" y="0" width="22.66" height="8" fill="#663399"/>
+    <rect x="293.60" y="0" width="21.40" height="8" fill="#ff5a03"/>
     </g>
   </g>
   <g transform="translate(25.00 98)">
@@ -23,7 +23,7 @@
   </g>
   <g transform="translate(25.00 128)">
     <circle cx="5" cy="-4" r="5" fill="#00ADD8"/>
-    <text x="17" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#d8dee9">Go 8.7%</text>
+    <text x="17" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#d8dee9">Go 8.8%</text>
   </g>
   <g transform="translate(170.00 128)">
     <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
