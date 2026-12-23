@@ -5,12 +5,12 @@
   <g transform="translate(0 62)">
     <clipPath id="barclip"><rect x="25" y="0" width="290" height="8" rx="4"/></clipPath>
     <g clip-path="url(#barclip)">
-    <rect x="25.00" y="0" width="142.40" height="8" fill="#4F5D95"/>
-    <rect x="167.40" y="0" width="51.06" height="8" fill="#f1e05a"/>
-    <rect x="218.45" y="0" width="27.25" height="8" fill="#00ADD8"/>
-    <rect x="245.71" y="0" width="25.61" height="8" fill="#3178c6"/>
-    <rect x="271.31" y="0" width="22.34" height="8" fill="#663399"/>
-    <rect x="293.66" y="0" width="21.34" height="8" fill="#ff5a03"/>
+    <rect x="25.00" y="0" width="142.32" height="8" fill="#4F5D95"/>
+    <rect x="167.32" y="0" width="51.02" height="8" fill="#f1e05a"/>
+    <rect x="218.34" y="0" width="27.40" height="8" fill="#00ADD8"/>
+    <rect x="245.74" y="0" width="25.62" height="8" fill="#3178c6"/>
+    <rect x="271.36" y="0" width="22.32" height="8" fill="#663399"/>
+    <rect x="293.68" y="0" width="21.32" height="8" fill="#ff5a03"/>
     </g>
   </g>
   <g transform="translate(25.00 98)">
